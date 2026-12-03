@@ -1,0 +1,111 @@
+
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:gravity="center"
+            android:text="NU ORDERING SYSTEM"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:background="#0B1F5C" />
+
+        <TextView
+            android:id="@+id/txtWelcome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#0B1F5C" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:text="Choose your chess products:"
+            android:textSize="18sp"
+            android:textColor="#333333" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/chess_board"
+            android:scaleType="fitCenter"
+            android:contentDescription="Chess Board" />
+
+        <CheckBox
+            android:id="@+id/cbBoard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chess Board - ₱500"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/chess_mat"
+            android:scaleType="fitCenter"
+            android:contentDescription="Chess Mat" />
+
+        <CheckBox
+            android:id="@+id/cbMat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chess Mat - ₱250"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/premium_mat"
+            android:scaleType="fitCenter"
+            android:contentDescription="Premium Chess Mat" />
+
+        <CheckBox
+            android:id="@+id/cbPremiumMat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Premium Chess Mat - ₱1,500"
+            android:textSize="16sp" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_marginTop="15dp"
+            android:src="@drawable/luxury_mat"
+            android:scaleType="fitCenter"
+            android:contentDescription="Luxury Chess Mat" />
+
+        <CheckBox
+            android:id="@+id/cbLuxuryMat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Luxury Chess Mat - ₱3,000"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnViewOrder"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="25dp"
+            android:text="VIEW ORDER"
+            android:backgroundTint="#0B1F5C" />
+
+    </LinearLayout>
+
+</ScrollView>
